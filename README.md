@@ -9,6 +9,7 @@ The main objective of these assignments is to improve my frontend development sk
 ## Projects Included
 
 ### 1. Professional Portfolio Website
+
 A personal portfolio website to showcase my profile, skills, projects, and contact information.
 
 **Features:**
@@ -19,7 +20,10 @@ A personal portfolio website to showcase my profile, skills, projects, and conta
 - Contact section
 - Responsive design
 
+**Live Demo:** [View Portfolio Website](https://mondalratul2006-ai.github.io/WeIntern-Week1-Assignments/portfolio-website/)
+
 ### 2. Responsive Business Landing Page
+
 A modern business landing page designed to present services and attract potential customers.
 
 **Features:**
@@ -30,7 +34,10 @@ A modern business landing page designed to present services and attract potentia
 - Contact form
 - Responsive layout
 
+**Live Demo:** [View Business Landing Page](https://mondalratul2006-ai.github.io/WeIntern-Week1-Assignments/business-landing-page/)
+
 ### 3. CSS Challenge
+
 A collection of CSS exercises demonstrating modern layout techniques and animations.
 
 **Features:**
@@ -39,6 +46,8 @@ A collection of CSS exercises demonstrating modern layout techniques and animati
 - Hover effects
 - CSS animations and transitions
 - Responsive design
+
+**Live Demo:** [View CSS Challenge](https://mondalratul2006-ai.github.io/WeIntern-Week1-Assignments/css-challenge/)
 
 ## Technologies Used
 
@@ -79,15 +88,39 @@ WeIntern-Week1-Assignments/
 4. Right-click and select **Open with Live Server**.
 5. View the project in your browser.
 
-## Live Demo Links
-
-- Portfolio Website: To be added
-- Business Landing Page: To be added
-- CSS Challenge: To be added
-
 ## Screenshots
 
-Screenshots of all three projects will be added to the `screenshots` folder.
+### Portfolio Website
+
+![Portfolio Desktop](screenshots/portfolio-home-desktop.png)
+
+![Portfolio Mobile](screenshots/portfolio-home-mobile.png)
+
+![Portfolio Projects](screenshots/projects.png)
+
+![Portfolio Contact](screenshots/portfolio-contact.png)
+
+### Business Landing Page
+
+![Business Landing Desktop](screenshots/landing-desktop.png)
+
+![Business Landing Mobile](screenshots/landing-hero-mobile.png)
+
+![Business Services](screenshots/landing-services.png)
+
+![Business About](screenshots/landing-about.png)
+
+![Business Contact](screenshots/landing-contact-form.png)
+
+### CSS Challenge
+
+![Flexbox Desktop](screenshots/flex-desktop.png)
+
+![Flexbox Mobile](screenshots/flex-mobile.png)
+
+![CSS Grid](screenshots/grid-layout.png)
+
+![CSS Animation](screenshots/animation-demo.png)
 
 ## Author
 
